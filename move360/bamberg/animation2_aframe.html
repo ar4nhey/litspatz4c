@@ -12,7 +12,7 @@
         // Include the ObjectMover class
         // Create an instance of ObjectMover for the box
         const floatingMover = new AframeMover('floating','aframe');
-        const vDuration = 45000;
+        const vDuration = 15000;
         // Time stamps alternative hide/show
 	const boxMover = new AframeMover('movingbox','aframe');
     //boxMover.setVisibleTimes([ 0.001 , 0.1 ]);
@@ -27,15 +27,15 @@
     //boxMover.setEndPosition(2, -3, -10);
     boxMover.setLoop(true);
     boxMover.setStartPosition(4, -3, -10);
-    boxMover.setMiddle1Position(6, -4, -5);
-    boxMover.setMiddle2Position(10, -4, -5);
-    boxMover.setEndPosition(12, -5.3, -25);
+    boxMover.setMiddle1Position(6, -6, -5);
+    boxMover.setMiddle2Position(14, -12, -5);
+    boxMover.setEndPosition(84, -35.3, -225);
    // Set start and end rotations - no rotation
     boxMover.setStartRotation(0, 2.5, 0);
     boxMover.setEndRotation(0, -4.2, 0);
     
     boxMover.setStartScale(0.5);
-    boxMover.setEndScale(0.2);
+    boxMover.setEndScale(0.001);
    
     // Set duration
     boxMover.setDuration(vDuration); // 30 seconds
