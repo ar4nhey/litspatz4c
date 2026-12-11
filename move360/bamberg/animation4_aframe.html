@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -24,17 +23,17 @@
         // y: -down/+up
         // z: -rear/+front
         // (0,0,0) is the marker position
-        runningMover.setEndPosition(-180.0 , -57.0 , -222);
-        runningMover.setMiddle1Position(-100,-55.5,-151.3);
+        runningMover.setStartPosition(-213,-102,-50.0);
+        runningMover.setMiddle1Position(-100,-75.5,-151.3);
         runningMover.setMiddle2Position(-120,-57.75,-168.5);
-        runningMover.setStartPosition(-55,-57.5,-38.0);
+        runningMover.setEndPosition(-180.0 , -57.0 , -222);
         runningMover.setLoop(true);
         // Set start and end rotations - no rotation
         runningMover.setStartRotation(0,-1.5,0);
 	    runningMover.setMiddle1Rotation(0,-1.35,0);
         runningMover.setMiddle2Rotation(0,-1.2,0);
         runningMover.setEndRotation(0,0,0);
-        
+
         // Set duration
         runningMover.setDuration(24000); // i.e. 30000/1000 seconds
 
@@ -78,6 +77,6 @@
 	<a-sky src="#sky" rotation="0 -90 0" ></a-sky>
     <!-- Add a camera e.g. position="0 2 2" rotation="0 0 0" -->
     <a-camera position="0 3 3" camera="" rotation="-16 64.3 0" look-controls="" wasd-controls="" data-aframe-inspector-original-camera=""></a-camera>
-  <div class="a-loader-title" style="display: none;">Bamberg Animation 1</div></a-scene>
+  <div class="a-loader-title" style="display: none;">Bamberg Animation 4 - </div></a-scene>
 </body>
 </html>
