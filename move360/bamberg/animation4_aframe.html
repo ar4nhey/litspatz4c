@@ -23,19 +23,24 @@
         // y: -down/+up
         // z: -rear/+front
         // (0,0,0) is the marker position
+        var MAX_path = 1;
+        var ID_path = 0; 
         runningMover.setStartPosition(-213,-102,-50.0);
         runningMover.setMiddle1Position(-100,-75.5,-151.3);
-        runningMover.setMiddle2Position(-120,-57.75,-168.5);
-        runningMover.setEndPosition(-180.0 , -57.0 , -222);
+        runningMover.setMiddle2Position(-180,-57.75,-168.5);
+        //runningMover.setMiddle3Position(-120,-57.75,-168.5);
+        //runningMover.setMiddle4Position(-120,-57.75,-168.5);
+        //runningMover.setMiddle5Position(-120,-57.75,-168.5);
+        runningMover.setEndPosition(-870.0 , -127.0 , -122);
         runningMover.setLoop(true);
         // Set start and end rotations - no rotation
         runningMover.setStartRotation(0,-1.5,0);
 	    runningMover.setMiddle1Rotation(0,-1.35,0);
-        runningMover.setMiddle2Rotation(0,-1.2,0);
-        runningMover.setEndRotation(0,0,0);
+        runningMover.setMiddle2Rotation(0,0,0);
+        runningMover.setEndRotation(0,+3.5,0);
 
         // Set duration
-        runningMover.setDuration(24000); // i.e. 30000/1000 seconds
+        runningMover.setDuration(54000); // i.e. 30000/1000 seconds
 
         // Start the movement
         runningMover.startMovement();
@@ -43,7 +48,7 @@
 
 </head>
 <body>
-  <a-scene inspector="" keyboard-shortcuts="" screenshot="" vr-mode-ui="" device-orientation-permission-ui="" visible="">
+  <a-scene inspector="" keyboard-shortcuts="" screenshot="" vr-mode-ui="" device-orientation-permission-ui="" visible="" rotation="0 40 0">
     <!-- Load the 3D model -->
     <a-assets>
       <a-asset-item id="my3dmodel" src="../../model3d/ortwin_raft_no_sail.glb"></a-asset-item>
