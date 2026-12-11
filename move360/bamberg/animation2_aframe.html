@@ -11,39 +11,10 @@
 	<script>
         // Include the ObjectMover class
         // Create an instance of ObjectMover for the box
-        const floatingMover = new AframeMover('floating','ar');
+        const floatingMover = new AframeMover('floating','aframe');
         const vDuration = 45000;
         // Time stamps alternative hide/show
-        //floatingMover.setVisibleTimes([ 0.001 , 0.42 ]);
-        // 0.1 = Hide after 10% of animation time
-        // 0.3 = Show after 30% of animation time
-        // 0.5 = Hide after 50% of animation time
-        // ...
-        // All positions are 3D coordinates (x,y,z)
-        // x: -left/+right
-        // y: -down/+up
-        // z: -rear/+front
-        // (0,0,0) is the marker position
-        floatingMover.setStartPosition(9, -2, -22);
-        floatingMover.setMiddlePosition(8, -3, -12);
-        floatingMover.setEndPosition(7, -3, -7);
-        floatingMover.setLoop(true);
-        // Set start and end rotations - no rotation
-        floatingMover.setStartRotation(0 , 2.0 , 0);
-        floatingMover.setEndRotation(0 , 0 , 0);
-
-        floatingMover.setStartScale(0.1);
-        floatingMover.setMiddle1ScaleVert(0.2);
-        floatingMover.setMiddle2ScaleVert(0.5);
-        floatingMover.setEndScaleVert(1.0);
-
-        // Set duration
-        floatingMover.setDuration(vDuration); // i.e. 30000/1000 seconds
-
-        // Start the movement
-        floatingMover.startMovement();
-
-	const boxMover = new AframeMover('movingbox','ar');
+	const boxMover = new AframeMover('movingbox','aframe');
     //boxMover.setVisibleTimes([ 0.001 , 0.1 ]);
 
 		// Set start and end positions (x,y,z)
@@ -55,13 +26,17 @@
     //boxMover.setMiddle2Position(6, -4, -15);
     //boxMover.setEndPosition(2, -3, -10);
     boxMover.setLoop(true);
-    boxMover.setStartPosition(12, -5.3, -25);
-    boxMover.setMiddle1Position(10, -4, -5);
-    boxMover.setMiddle2Position(6, -4, -5);
-    boxMover.setEndPosition(2, -3, -10);
-    // Set start and end rotations - no rotation
-    boxMover.setStartRotation(0, 0, 0);
-    boxMover.setEndRotation(0, 2, 0);
+    boxMover.setStartPosition(4, -3, -10);
+    boxMover.setMiddle1Position(6, -4, -5);
+    boxMover.setMiddle2Position(10, -4, -5);
+    boxMover.setEndPosition(12, -5.3, -25);
+   // Set start and end rotations - no rotation
+    boxMover.setStartRotation(0, 2.5, 0);
+    boxMover.setEndRotation(0, -4.2, 0);
+    
+    boxMover.setStartScale(0.5);
+    boxMover.setEndScale(0.2);
+   
     // Set duration
     boxMover.setDuration(vDuration); // 30 seconds
 
@@ -75,21 +50,20 @@
     <!-- Load the 3D model -->
     <a-assets>
       <a-asset-item id="my3dmodel" src="../../model3d/ortwin_raft_no_sail.glb"></a-asset-item>
-      <a-asset-item id="treasure3d" src="../../model3d/treasure-chest-cutted_2.glb"></a-asset-item>
+      <a-asset-item id="treasure3d" src="../../model3d/treasure_chest.glb"></a-asset-item>
       <img id="sky" src="../../img360/Bamberg1_Bibliothek.JPG">
     </a-assets>
 
     <!-- Add the 3D model to the scene -->
-    <a-entity floating position="-18 -3 -18">
+     <!-- Add the 3D model to the scene -->
+   <a-entity movingbox position="-18, -3, -18">
 	<a-entity gltf-model="#my3dmodel"
 		scale="0.01 0.01 0.01"
       		rotation="0 0 0"
 		animation-mixer>
 	</a-entity>
-    </a-entity>
-     <!-- Add the 3D model to the scene -->
-   <a-entity movingbox position="-18, -3, -18">
 	<a-entity gltf-model="#treasure3d"
+	   position="1.2 0 0" 
 		scale="0.05 0.05 0.05"
       		rotation="0 0 0"
 		animation-mixer>
