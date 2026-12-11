@@ -73,11 +73,14 @@
 	</p>
   </div>
 -->
-	
+
 </div>
 <div class="row">
   <div class="column" style="background-color:#bcd6cd;">
-	<button class="help-button" id="help1" onclick="show360DegreeHelper()">360-Gradbild</button>
+  <a href="#" class="linkbutton" onclick="show360Degree(vBasename,vDir,vMarker);return false;">
+      360-Gradbild
+    </a>
+  	<button class="help-button" id="help1" onclick="show360DegreeHelper();show360Degree(vBasename,vDir,vMarker);return false;">360-Gradbild - Info</button>
 	<br/>
 	<b>Erklärung:</b> In dieser Webseite werden die 3D-Objekte in einem 360-Grad-Bild darstellt.
  </div>
@@ -89,11 +92,14 @@
     </audio>
 
   -->
-      <button class="help-button" id="help3" onclick="showAudioHelper()">Audio</button>
+    <a href="https://studien.bildungsforschung.uni-bamberg.de/litspatz_materialien/ARStation4.mp3"" class="linkbutton" onclick="showAudioHelper()">
+      Audio - Geschichte
+    </a>
+      <button class="help-button" id="help3" onclick="showAudioHelper()" style="display:hidden">Audio Info</button>
       <br/>
- 	Mit dem Audiokommentar können Sie sich einen 
- 	<a href="https://studien.bildungsforschung.uni-bamberg.de/litspatz_materialien/ARStation4.mp3" target="_blank">Ausschnitt der Geschichte anhören</a>, 
-	zu der die VR-Animation <i>"<span id="title4animation"></span>"</i> erstellt wurde. 
+ 	Mit dem Audiokommentar können Sie sich einen
+ 	<a href="https://studien.bildungsforschung.uni-bamberg.de/litspatz_materialien/ARStation4.mp3" target="_blank">Ausschnitt der Geschichte anhören</a>,
+	zu der die VR-Animation <i>"<span id="title4animation"></span>"</i> erstellt wurde.
  </div>
  <div class="column" style="background-color:#bcd6cd;">
    <button class="help-button" id="help1" onclick="window.document.location='index.html'">Alle Stationen</button>
@@ -102,7 +108,7 @@
    Die VR-Animation ist für den unter dem OpenStreetMap-Link angegebenen Ort vorgesehen.
 </div>
 
-<!--	
+<!--
   <div class="column" style="background-color:#bcd6cd;">
 	<button class="help-button" id="help2" onclick="showARMarkerHelper(vMarker)">AR-Marker</button>
 	<br/>
@@ -115,7 +121,7 @@
   Mit AR können Sie die Position der Litzspatz in der Realität über GPS-Koordinaten visualisieren und eine georeferenzierte Darstellung erstellen
  </div>
 -->
-	
+
 </div>
 <hr>
 <center>
