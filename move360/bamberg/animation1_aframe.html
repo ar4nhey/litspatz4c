@@ -27,7 +27,7 @@
         floatingMover.setStartPosition(-41,3,-144);
         floatingMover.setMiddle1Position(43,-8,-29);
         floatingMover.setMiddle2Position(+33,-3,-15);
-        floatingMover.setEndPosition(+56,-4.3,7.2);
+        floatingMover.setEndPosition(+71.6,-4.34,19.2);
         floatingMover.setLoop(true);
         // Set start and end rotations - no rotation
         floatingMover.setStartRotation(0 , 0 , 0);
@@ -45,10 +45,10 @@
 		// x: -left/+right
 		// y: -down/+up
 		// z: -rear/+front
-		
+
 		boxMover.setStartPosition(-18, -3, -18);
 	    boxMover.setMiddlePosition(23, -3, -5);
-	  	boxMover.setEndPosition(+50, -3, 13);
+	  	boxMover.setEndPosition(+57, -3, 17.2);
 	  	boxMover.setLoop(true);
 		// Set start and end rotations - no rotation
 		boxMover.setStartRotation(0, 0, 0);
@@ -58,7 +58,7 @@
 		boxMover.setDuration(vDuration); // 45 seconds
 
 		// Start the movement
-		boxMover.startMovement();	
+		boxMover.startMovement();
 
 
 		AFRAME.registerComponent('audiohandler', {
@@ -112,7 +112,7 @@
 		scale="0.01 0.01 0.01"
       		rotation="0 0 0"
 		animation-mixer>
-	</a-entity>	    
+	</a-entity>
     </a-entity>
      <!-- Add the 3D model to the scene -->
    <a-entity movingbox position="-18, -3, -18">
@@ -120,12 +120,12 @@
 		scale="0.05 0.05 0.05"
       		rotation="0 0 0"
 		animation-mixer>
-	</a-entity>	    
+	</a-entity>
    </a-entity>
    <!--<a-image position="0 0 -2" src="https://studien.bildungsforschung.uni-bamberg.de/litspatz_materialien/counterba.jpg" width="1" heigth="1"></a-image> -->
 	  <!--
  	<a-box position="0 0 -2" color="blue" audiohandler></a-box>
-  	<a-text position="0 0 -2" color="white" audiohandler></a-text>	  
+  	<a-text position="0 0 -2" color="white" audiohandler></a-text>
 	  <a-curvedimage src="#logo4litspatz" height="3.0" radius="5.7" theta-length="72"
                  rotation="0 100 0" scale="0.8 0.8 0.8"></a-curvedimage>
   <a-image position="0 0 -2" src="https://studien.bildungsforschung.uni-bamberg.de/litspatz_materialien/LitSpatzLogo.jpg" width="4" heigth="2.5"></a-image>
@@ -135,9 +135,9 @@
 	<a-entity position="0 0 -2" scale="13 13 13" text="font: mozillavr; value: Audio" color="white" audiohandler></a-entity>
   	<a-box position="0 -2  0" color="blue" audiohandler></a-box>
   	<a-entity id="litspatz1comment" sound="src:audio/animation1audio.mp3"></a-entity>
-	  
+
 	  -->
-	
+
     <!-- Add some basic lighting -->
     <a-light type="ambient" color="#FFF" light=""></a-light>
     <a-light type="point" color="#fff" position="0 2 2" light=""></a-light>
