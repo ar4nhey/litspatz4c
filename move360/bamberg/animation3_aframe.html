@@ -12,6 +12,7 @@
         // Include the ObjectMover class
         // Create an instance of ObjectMover for the box
         const runningMover = new AframeMover('running','aframe');
+		//const jumpMover    = new AframeMover('jump','aframe');
 
         // Time stamps alternative hide/show
         // runningMover.setVisibleTimes([ 0.1 , 0.3 , 0.5 , 0.7 , 0.9]);
@@ -24,20 +25,33 @@
         // y: -down/+up
         // z: -rear/+front
         // (0,0,0) is the marker position
-        runningMover.setStartPosition(19 , 0 , -13);
+        runningMover.setStartPosition(19 , -2.5 , -13);
         runningMover.setMiddle1Position(12,0,-12);
         runningMover.setMiddle2Position(7,0.1,-11);
-        runningMover.setEndPosition(3.643,-0.6,-17);
+        runningMover.setEndPosition(3,-0.3,-18);
         runningMover.setLoop(true);
+        
+        // (0,0,0) is the marker position
+        //jumpMover.setStartPosition(19 , -2.5 , -13);
+        //jumpMover.setMiddle1Position(3,-0.3,-18);
+        //jumpMover.setMiddle2Position(3,1.3,-18);
+        //jumpMover.setEndPosition(3,-0.3,-18);
+        //jumpMover.setLoop(true);
         // Set start and end rotations - no rotation
-        runningMover.setStartRotation(0,100,0,"deg");
+        runningMover.setStartRotation(0,10,0,"deg");
         runningMover.setEndRotation(0,60,0,"deg");
+        runningMover.setStartScale(1.0);
+        runningMover.setEndScale(0.01);
+        // jumpgMover.setStartRotation(0,10,0,"deg");
+        // jumpMover.setEndRotation(0,60,0,"deg");
 
         // Set duration
         runningMover.setDuration(12000); // i.e. 30000/1000 seconds
+        // jumpMover.setDuration(12000); // i.e. 30000/1000 seconds
 
         // Start the movement
         runningMover.startMovement();
+	    //jumpMover.startMovement();
 	</script>
 
 </head>
@@ -48,18 +62,20 @@
       <a-asset-item id="my3dmodel" src="../../model3d/red_elf_running_animation_bl3.glb"></a-asset-item>
       <img id="sky" src="../../img360/Bamberg3_Bruecke_blaues_Haus.JPG">
     </a-assets>
+    <a-box id="greybox" position="1.9 1.8 -15.0" material="color: #ACACAC;opacity:1.0" rotation="0 19.594 0" scale="1.014 0.186 0.285"  width="3.50" height="2.60" depth="0.50"  ></a-box>
+    <a-box id="darkbox" position="1.9 0.522 -15.0" material="color: #333333;opacity:1.0" rotation="0 19.594 0" scale="1.014 0.712 0.285"  width="3.50" height="2.80" depth="0.50" ></a-box>
 
     <!-- Add the 3D model to the scene -->
     <a-entity running position="0 -13 0" rotation="0 0 0">
     	<a-entity gltf-model="#my3dmodel"
-        scale="0.04 0.04 0.04"
+        scale="0.03 0.03 0.03"
         position="0 0 0"
         rotation="0 180 0"
         animation-mixer></a-entity>
 
 
     </a-entity>
-
+   
     <!-- Add some basic lighting -->
     <a-light type="ambient" color="#FFF" light=""></a-light>
     <a-light type="point" color="#fff" position="0 2 2" light=""></a-light>
